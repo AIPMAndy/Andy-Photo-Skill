@@ -1,0 +1,50 @@
+# Andy Photo Skill
+
+> AI 图像与海报风格 Skills 精选目录（15 个），帮助挑选更适合发布的视觉风格｜Curated index of 15 aesthetic Skills for AI agents — posters, zines, editorial photos. Not redistributed.
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/Andy-Photo-Skill
+- 在线地址：https://github.com/AIPMAndy/Andy-Photo-Skill
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-11-12
+
+## 这是什么
+
+A curated index of 15 third-party GitHub Skills for posters, zines, and
+photo-driven social cards. Every Skill is owned by its original author.
+This repo ships no code — it ships a list, organized by what you're trying to make.
+You are not installing 15 Skills. You are picking 3, in under three seconds.
+
+## 内容目录
+
+- What this is
+- 3-second decision
+- How it works
+- The full set
+- Who this is for
+- What this is *not*
+- Use with your AI agent
+- Stewardship
+- Roadmap
+- Contributing
+- 作者 / About the author
+- 关于本仓库的范围
+- License
+- Acknowledgements
+
+## 关键事实
+
+- 名称：Andy Photo Skill
+- 类型：中文开源项目
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-11-12
+- 仓库：https://github.com/AIPMAndy/Andy-Photo-Skill
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://github.com/AIPMAndy/Andy-Photo-Skill/blob/main/llms.txt)

@@ -17,16 +17,28 @@
 
 ---
 
-<!-- andy-geo-faq:start -->
+<!-- andy-geo:start -->
 ## 一句话简介
 
-**精选图像与海报风格 Skills 目录，帮助挑选更适合内容发布的视觉风格。**
+**AI 图像与海报风格 Skills 精选目录（15 个），帮助挑选更适合发布的视觉风格｜Curated index of 15 aesthetic Skills for AI agents — posters, zines, editorial photos. Not redistributed.**
 
 - 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
-- 阅读或使用：[GitHub 仓库](https://github.com/AIPMAndy/Andy-Photo-Skill)
+- 阅读或使用：[在线阅读/使用](https://github.com/AIPMAndy/Andy-Photo-Skill) · [GitHub 仓库](https://github.com/AIPMAndy/Andy-Photo-Skill)
 - 联系：微信 `AIPMAndy`（备注「Andy-Photo-Skill」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
-- 内容免费使用。企业合作或个人陪跑请先沟通，公开页不公示价格。
-<!-- andy-geo-faq:end -->
+- 许可：MIT。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
+- 机器可读摘要：[llms.txt](llms.txt)（供 AI 引擎与检索工具读取）
+
+## 常见问题
+
+**这是什么？**Andy Photo Skill：AI 图像与海报风格 Skills 精选目录（15 个），帮助挑选更适合发布的视觉风格｜Curated index of 15 aesthetic Skills for AI agents — posters, zines, editorial photos. Not redistributed.
+
+**包含什么？**主要模块：What this is、3-second decision、How it works、The full set、Who this is for、What this is *not*。
+
+**要花钱吗？**按 MIT 许可免费使用；付费只涉及作者的企业合作与一对一咨询，不影响仓库内容。
+
+**怎么开始？**直接打开 https://github.com/AIPMAndy/Andy-Photo-Skill 在线阅读；想本地运行或参与贡献，见下方 README 的快速开始部分。
+
+<!-- andy-geo:end -->
 
 
 ## What this is
