@@ -30,6 +30,12 @@
 
 ---
 
+## 生图总入口 — Andy Photo Director
+
+让 Codex 或其他 Agent 先读取 [SKILL.md](SKILL.md)：按用途识别需求、选择构图与风格、调用宿主生图工具、逐图验收。原有 15 个精选条目不变。
+
+新增 [Vane GPT Image Skills](https://github.com/VaneAi888/vane-gpt-image-skills) 的按需路由参考：电影级构图、编号封面、小红书图文等。MIT 许可与作者署名见 SKILL.md；不打包上游代码和素材，不计入已审计核心清单。实际出图依赖宿主能力，上游各模块的独立运行测试尚待完成。
+
 ## 3 秒决策
 
 你已经知道自己做什么了。选一条方向，先抓 `LEAD` 装上。
