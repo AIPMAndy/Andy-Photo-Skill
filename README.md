@@ -56,6 +56,12 @@ You are not installing 15 Skills. You are **picking 3**, in under three seconds.
 
 ---
 
+## Agent entry point — Andy Photo Director
+
+Start with [SKILL.md](SKILL.md) for an outcome-driven image workflow: route by use case, choose a visual structure, generate with the host image tool, and validate the result. The original 15-item index is unchanged.
+
+The workflow also links to the [Vane GPT Image Skills](https://github.com/VaneAi888/vane-gpt-image-skills) collection (MIT; attribution and review scope in SKILL.md): cinematic layouts, numbered cover styles, Xiaohongshu carousels and other reference workflows. These are separately tracked upstream references, not additional audited core entries or bundled assets. Image generation requires a compatible host; independent upstream runtime testing is still pending.
+
 ## 3-second decision
 
 You already know what you publish. Pick the lane that matches and grab
